@@ -1,6 +1,6 @@
-# AI Decorator
+# AI Decorator Ported To 2.2091
 
-A [Geode](https://geode-sdk.org) mod for Geometry Dash 2.2081. Build a structure in the editor, select it, press the **AI** button, describe how you want it to look, and Google Gemini (free tier) generates decoration objects around it.
+A [Geode](https://geode-sdk.org) This Mod was ported to Geometry Dash 2.2091 i edited the mod support ver etc. Build a structure in the editor, select it, press the **AI** button, describe how you want it to look, and Google Gemini (free tier) generates decoration objects around it.
 
 ## How it works
 
