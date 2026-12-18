@@ -1,16 +1,16 @@
 {
-	"geode": "5.11.2",
+	"geode": "6.0.0",
 	"gd": {
-		"win": "2.2081",
-		"android": "2.2081",
-		"mac": "2.2081",
-		"ios": "2.2081"
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
 	},
-	"id": "bob0byte.ai-decorator",
-	"name": "AI Decorator",
-	"version": "v1.3.0",
-	"developer": "bob0byte",
-	"description": "Decorate a selected structure like 2,200+ real levels (official, rated and Epic levels), with pulses, color shifts and trigger effects. Works offline.",
+	"id": "fazoxengd.ai-decorator",
+	"name": "AI Decorator PORT beta",
+	"version": "v1.3.1",
+	"developer": "bob0byte & FazoxenGD",
+	"description": " Ported to 2.2091 by:FazoxenGD Decorate a selected structure like 2,200+ real levels (official, rated and Epic levels), with pulses, color shifts and trigger effects. Works offline.",
 	"tags": [
 		"editor",
 		"enhancement"
